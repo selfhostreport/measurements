@@ -1,5 +1,7 @@
 # selfhostreport measurements
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25490034.svg)](https://doi.org/10.5281/zenodo.25490034)
+
 Every run published on [selfhostreport.com](https://selfhostreport.com/measure/), as data: one row per run in
 `data/runs.csv`, one object per run in `data/runs.json`.
 
@@ -44,3 +46,7 @@ always matches the number of published runs on [selfhostreport.com/measure](http
 ## Licence
 
 CC BY 4.0. See `LICENSE`. Attribution: **selfhostreport.com** — link to https://selfhostreport.com/ where you use it.
+
+## How to cite
+
+Cite the concept DOI, [10.5281/zenodo.25490034](https://doi.org/10.5281/zenodo.25490034): it always resolves to the latest release. A release of its own has a version DOI, and v1.0.0 is [10.5281/zenodo.25490035](https://doi.org/10.5281/zenodo.25490035).
